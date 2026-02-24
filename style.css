@@ -1,0 +1,95 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e0e0e0;
+    margin: 0;
+}
+
+.contenedor {
+    position: relative;
+    width: 200px;
+    height: 250px;
+}
+
+/* La Cara */
+.cara {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    width: 150px;
+    height: 150px;
+    background-color: #ffdbac;
+    border: 4px solid #222;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* El Sombrero */
+.sombrero-copa {
+    position: absolute;
+    top: 10px;
+    left: 45px;
+    width: 110px;
+    height: 90px;
+    background-color: #222;
+    z-index: 2;
+}
+
+.sombrero-ala {
+    position: absolute;
+    top: 90px;
+    left: 20px;
+    width: 160px;
+    height: 15px;
+    background-color: #222;
+    border-radius: 10px;
+    z-index: 3;
+}
+
+/* Ojos */
+.ojos {
+    position: absolute;
+    top: 55px;
+    left: 40px;
+    width: 12px;
+    height: 12px;
+    background-color: #222;
+    border-radius: 50%;
+  
+    box-shadow: 55px 0 0 #222;
+}
+
+
+.bigote-izq, .bigote-der {
+    position: absolute;
+    top: 85px;
+    width: 55px;
+    height: 25px;
+    background-color: white;
+    border: 3px solid #222;
+    border-radius: 40px 40px 5px 15px;
+}
+
+.bigote-izq {
+    left: 20px;
+    transform: rotate(-15deg);
+}
+
+.bigote-der {
+    right: 20px;
+    transform: scaleX(-1) rotate(-15deg); 
+}
+
+
+.nariz {
+    position: absolute;
+    top: 75px;
+    left: 68px;
+    width: 14px;
+    height: 10px;
+    background-color: rgba(0,0,0,0.1);
+    border-radius: 50%;
+}
